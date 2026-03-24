@@ -1,0 +1,96 @@
+{
+  "name": "smart-pact",
+  "version": "1.0.8",
+  "description": "Zero-maintenance contract testing: auto-generates Pact contracts from real traffic, catches data-level regressions, manages service dependencies, and integrates into any CI/CD pipeline.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "require": "./dist/index.js",
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build":          "tsc",
+    "build:clean":    "rimraf dist && tsc",
+    "test":           "jest",
+    "test:watch":     "jest --watch",
+    "test:coverage":  "jest --coverage",
+    "lint":           "eslint src --ext .ts",
+    "lint:fix":       "eslint src --ext .ts --fix",
+    "release":        "npm publish --access public"
+  },
+  "keywords": [
+    "pact",
+    "contract-testing",
+    "consumer-driven",
+    "microservices",
+    "api-testing",
+    "regression-testing",
+    "integration-testing",
+    "ci-cd",
+    "slack-notifications",
+    "service-mesh",
+    "dependency-graph",
+    "traffic-recording",
+    "test-automation",
+    "node",
+    "typescript"
+  ],
+  "author": {
+    "name": "SmartPact Contributors",
+    "url": "https://github.com/your-org/smart-pact"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/smart-pact.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-org/smart-pact/issues"
+  },
+  "homepage": "https://github.com/your-org/smart-pact#readme",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "chokidar": "^3.6.0",
+    "deep-diff": "^1.0.2",
+    "express": "^4.21.0",
+    "fs-extra": "^11.2.0",
+    "semver": "^7.6.3",
+    "uuid": "^10.0.0",
+    "winston": "^3.14.2"
+  },
+  "devDependencies": {
+    "@types/deep-diff": "^1.0.3",
+    "@types/express": "^4.17.21",
+    "@types/fs-extra": "^11.0.4",
+    "@types/jest": "^29.5.13",
+    "@types/node": "^22.5.4",
+    "@types/semver": "^7.5.8",
+    "@types/uuid": "^10.0.0",
+    "jest": "^29.7.0",
+    "rimraf": "^5.0.0",
+    "ts-jest": "^29.2.5",
+    "typescript": "^5.6.2"
+  },
+  "peerDependencies": {
+    "@pact-foundation/pact": ">=9.0.0",
+    "form-data": "^4.0.5"
+  },
+  "peerDependenciesMeta": {
+    "@pact-foundation/pact": {
+      "optional": true
+    }
+  }
+}

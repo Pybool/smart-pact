@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+.nyc_output/
+recordings/
+pacts/
+*.log
+.env
+.env.*
+.DS_Store

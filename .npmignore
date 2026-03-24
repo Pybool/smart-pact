@@ -1,0 +1,39 @@
+# Source files — consumers get the compiled dist/ only
+src/
+*.test.ts
+__tests__/
+
+# Dev config
+tsconfig.json
+jest.config.js
+.eslintrc*
+.eslintignore
+.prettierrc*
+nodemon.json
+
+# Test artifacts
+coverage/
+.nyc_output/
+
+# Local recordings and pacts (not part of the package)
+recordings/
+pacts/
+
+# Build tools
+node_modules/
+
+# CI / git
+.github/
+.gitlab-ci.yml
+.circleci/
+Jenkinsfile
+.git/
+.gitignore
+.gitattributes
+
+# Misc
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
